@@ -1,11 +1,12 @@
 # Módulo de Proyecto Integrado
-## Proyecto: _Título_
-### Curso <20xx/20xx>
+## Proyecto: Creación de microservicios y una canalización de CI/CD con AWS
 
-### _Nombre del alumno 1 - Curso_
-### _Nombre del alumno 2 - Curso_
+### Curso <2023/2024>
+
+### Guadalupe Luna Velázquez - Curso 2ºASIR
 
 ---
+
 
 ## Índice de contenido
 
@@ -29,4 +30,3 @@
    2. Problemas encontrados
    3.  Futuras mejoras
 9. [Referencias / bibliografía](9Doc_Referencias_Bibliografia)
-10. [Anexos](10Doc_Anexos)

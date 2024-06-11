@@ -1,3 +1,2 @@
-Proyecto Integrado _Nombre del Proyecto_ de _Curso_ del [IES Gran Capitan](https://informatica.iesgrancapitan.org) 
-- [@username1](http://www.github.com/username1)
-- [@username2](http://www.github.com/username2)
+Proyecto Integrado Creación de microservicios y una canalización de CI/CD con AWS de 2º ASIR del [IES Gran Capitan](https://informatica.iesgrancapitan.org) 
+- [guadalupelunv](http://www.github.com/guadalupelunv)

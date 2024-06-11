@@ -1,14 +1,15 @@
 ## Manual de Usuario
+Con la solución ya implementada, el usuario podría aumentar y deplegar tantos contenedores como queramos de cada microservicio, para evitar cuellos de botella.
 
-_Sección dedicada al desarrollo de la documentación de ayuda necesaria para el uso de la aplicación/servicio al usuario._
+Para aumentar o disminuir el número de estos, tendremos que entrar en el IDE de Cloud9 y en la terminal, dar la siguiente orden.
 
-_Está página tendrá el indice de contenidos del manual, y sus correspondientes páginas dentro de su carpeta correspondiente numerando las páginas de la misma forma que se han estrucutrado en la Documentación del Proyecto_
+```
+aws ecs update-service --cluster microservices-serverlesscluster --service customer-microservice --desired-count 3
+```
+![Manual 1](imagenes/manual1.png)
 
----
+Con esta orden, escalaremos los contenedores a 3 en el microservicio del cliente, por lo que el último número indicará cuantos contenedores desplegar del microservicio.
 
-### Indice de contenidos
+También podremos modificar los microservicios o solamente 1, esto se realiza al final del manual de despliegue, pero simplemente habría que hacer los cambios en Cloud 9, en el respectivo microservicio, actualizar los archivos en el repositorio y la invocación se invocará automáticamente.
 
-1. Apartado 1
-2. Apartado 2
-3. ....
 
